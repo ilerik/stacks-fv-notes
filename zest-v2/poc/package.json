@@ -1,0 +1,20 @@
+{
+  "name": "zest-v2-fv-sim",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@stacks/clarinet-sdk": "4.1.0",
+    "@stacks/clarinet-sdk-wasm": "4.1.0",
+    "@stacks/transactions": "7.6.0",
+    "fast-check": "^3.23.2",
+    "typescript": "5.9.2",
+    "vite": "7.3.1",
+    "vitest": "4.0.18",
+    "vitest-environment-clarinet": "4.0.0",
+    "@noble/secp256k1": "1.7.1",
+    "@noble/hashes": "1.1.5"
+  }
+}

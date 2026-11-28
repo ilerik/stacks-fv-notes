@@ -1,0 +1,7 @@
+== FV_MARKET=copy FV_MUT=no-monotonic FV_SEED=3 FV_RUNS=200 npx vitest run tests/fv-oracle.test.ts
+FV-SUMMARY {"tag":"copy-no-monotonic-s3","runs":200,"outcomes":{"400012":43,"400015":45,"400022":18,"ok":94},"byFault":{"future":{"400015":5},"none":{"ok":44},"neg":{"400015":6},"stale-edge":{"ok":7},"channel":{"400012":11},"expo-range":{"400012":6},"conf":{"400015":8},"stale":{"400015":6},"pubs":{"400012":7},"list2":{"400022":8},"dup":{"400012":14},"conf-edge":{"ok":10},"same-ts-diff-price":{"ok":8},"list0":{"400015":11},"above-env":{"400012":4},"as-stx":{"400015":7},"expo-alt":{"400012":1,"ok":6},"extra-unknown":{"ok":8},"bad-sig":{"400022":10},"btc-missing":{"400015":2},"replay-older":{"ok":5},"future-edge":{"ok":6}},"accepted":94,"sameTsAccepted":8,"violations":{"P-INVALID-ACCEPTED":5}}
+== FV_SEED=1 FV_RUNS=40 npx vitest run tests/fv-combo.test.ts
+FV-SUMMARY {"tag":"deployed-base-s1","runs":40,"outcomes":{"{\"type\":\"uint\",\"value\":\"400005\"}":31,"{\"type\":\"uint\",\"value\":\"400015\"}":2,"ok":7},"okWithDebt":7,"maxLtvLast":5977,"violations":0}
+== FV_SEED=2 FV_RUNS=40 npx vitest run tests/fv-combo.test.ts
+FV-SUMMARY {"tag":"deployed-base-s2","runs":40,"outcomes":{"{\"type\":\"uint\",\"value\":\"400005\"}":28,"ok":11,"{\"type\":\"uint\",\"value\":\"400015\"}":1},"okWithDebt":11,"maxLtvLast":5996,"violations":0}
+ALLDONE

@@ -1,0 +1,50 @@
+P-SOC corollary: PROVED
+P-SEIZE composition: PROVED
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "2", "cp": "2", "dp": "2", "S": "2", "A": "2", "ltv": "0", "p": "0", "cf": "2", "dtr": "1/2"}}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-SWEEP", "branch": [0, 0, null], "real": true, "result": "PROVED", "sec": 0.1}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-SWEEP", "branch": [0, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-SWEEP", "branch": [1, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-SWEEP", "branch": [1, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-CORE", "branch": [0, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-CORE", "branch": [0, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-CORE", "branch": [1, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-CORE", "branch": [1, 1, null], "real": true, "result": "PROVED", "sec": 0.2}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "2", "cp": "2", "dp": "2", "S": "2", "A": "2", "ltv": "0", "p": "0", "cf": "2", "dtr": "1/2"}}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-SWEEP", "branch": [0, 0, null], "real": true, "result": "PROVED", "sec": 0.1}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-SWEEP", "branch": [0, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-SWEEP", "branch": [1, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-SWEEP", "branch": [1, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-CORE", "branch": [0, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-CORE", "branch": [0, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-CORE", "branch": [1, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-CORE", "branch": [1, 1, null], "real": true, "result": "PROVED", "sec": 0.1}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "2", "cp": "2", "dp": "2", "S": "2", "A": "2", "ltv": "0", "p": "0", "cf": "2", "dtr": "1/2"}}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SWEEP", "branch": [0, 0, null], "real": true, "result": "PROVED", "sec": 0.1}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SWEEP", "branch": [0, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SWEEP", "branch": [1, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SWEEP", "branch": [1, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-CORE", "branch": [0, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-CORE", "branch": [0, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-CORE", "branch": [1, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-CORE", "branch": [1, 1, null], "real": true, "result": "PROVED", "sec": 0.1}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "2", "cp": "2", "dp": "2", "S": "2", "A": "2", "ltv": "0", "p": "0", "cf": "2", "dtr": "1/2"}}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-SWEEP", "branch": [0, 0, null], "real": true, "result": "PROVED", "sec": 0.1}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-SWEEP", "branch": [0, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-SWEEP", "branch": [1, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-SWEEP", "branch": [1, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-CORE", "branch": [0, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-CORE", "branch": [0, 1, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-CORE", "branch": [1, 0, null], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-CORE", "branch": [1, 1, null], "real": true, "result": "PROVED", "sec": 0.2}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "1000002", "cp": "2", "dp": "2", "S": "1000000", "A": "1000001", "ltv": "2", "p": "1", "cf": "1000002", "dtr": "1000000"}}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-DEBT", "branch": null, "real": false, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-PEN", "branch": null, "real": false, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "500002", "cp": "2", "dp": "2", "S": "50000000", "A": "50000001", "ltv": "1", "p": "0", "cf": "500002", "dtr": "50000000"}}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-DEBT", "branch": null, "real": false, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "P-PEN", "branch": null, "real": false, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "2", "cp": "50000001", "dp": "2", "S": "500000", "A": "500001", "ltv": "1", "p": "0", "cf": "2", "dtr": "500000"}}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-DEBT", "branch": null, "real": false, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-PEN", "branch": null, "real": false, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "3", "cp": "50000002", "dp": "2", "S": "50000000", "A": "50000001", "ltv": "1", "p": "1", "cf": "3", "dtr": "50000000"}}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-DEBT", "branch": null, "real": false, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 8, "prop": "P-PEN", "branch": null, "real": false, "result": "PROVED", "sec": 0.0}

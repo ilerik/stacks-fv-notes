@@ -1,0 +1,20 @@
+[PROVED        ] D1 deposit never lowers share price
+[PROVED        ] D2 deposit never favours depositor: value(minted shares at post-price) <= assets paid
+[PROVED        ] D2b deposit never favours depositor: value(minted shares at pre-price) <= assets paid
+[COUNTEREXAMPLE] D4 min-deposit (100 sats) always mints >0 shares (unconstrained price)  cex={'N': 101, 'S': 1, 'a': 100}
+[PROVED        ] D4' min-deposit always mints >0 shares when price <= 100x
+[PROVED        ] D5 zero-supply re-entry: first depositor's price >= 1.0 (captures residual)
+[PROVED        ] F1 fund-claim assets never exceed net assets (no underflow, solvency)
+[PROVED        ] F2 fund-claim never lowers share price for remaining holders
+[PROVED        ] F2b fund-claim payout <= pro-rata share (rounding favours vault)
+[PROVED        ] S1 settle-pending leaves net assets and share price unchanged
+[PROVED        ] R1 profit log never lowers share price
+[PROVED        ] R2 covered loss: net assets (hence price) unchanged
+[PROVED        ] R3 passing check-max-deviation(7) => |p'-p|*1e4 < 8*p
+[PROVED        ] R4 three accepted logs after t0 are spaced >= W each (no same-window compounding)
+[PROVED        ] RM1 if net transfer succeeds, fee transfer cannot fail on balance (no half-redeem)
+[PROVED        ] RM2 invariant I-V preserved by a full redeem
+[PROVED        ] RM3 invariant I-V preserved by fund (V += A, funded += A)
+[PROVED        ] RM4 fee = assets*fee_bps/1e4 <= assets for fee_bps <= 200
+
+non-proved: ['D4 min-deposit (100 sats) always mints >0 shares (unconstrained price)']

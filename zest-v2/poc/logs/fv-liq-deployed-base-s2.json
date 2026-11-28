@@ -1,0 +1,1198 @@
+{
+ "summary": {
+  "tag": "deployed-base-s2",
+  "runs": 60,
+  "ok": 28,
+  "soc": 5,
+  "skipped": 0,
+  "errs": {
+   "{\"type\":\"uint\",\"value\":\"400018\"}": 13,
+   "{\"type\":\"uint\",\"value\":\"400008\"}": 11,
+   "runtime:ArithmeticOverflow": 6,
+   "runtime:UnwrapFailure": 2
+  },
+  "socLtvMinBps": 9310,
+  "multiOk": 9,
+  "violations": {}
+ },
+ "setup": {
+  "market": "SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-8-market",
+  "mutation": null
+ },
+ "runs": [
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "8417828",
+    "borrowBps": 4448,
+    "targetLtv": 961,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 14994.74392759956,
+   "lp": "4500",
+   "ltvH": 5461,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "19181828",
+    "borrowBps": 8504,
+    "targetLtv": 4073,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 28277.06949096754,
+   "lp": "7000",
+   "ltvH": 11073,
+   "soc": true,
+   "socLtvBps": 11073,
+   "socDebts": "[{\"type\":\"(tuple (aid uint) (scaled uint))\",\"value\":{\"aid\":{\"type\":\"uint\",\"value\":\"6\"},\"scaled\":{\"type\":\"uint\",\"value\":\"1057031503\"}}}]",
+   "ok": {
+    "n": 1,
+    "seized": "19181828",
+    "repaid": "4930962575"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "21357518",
+    "borrowBps": 7684,
+    "targetLtv": 3758,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 26298.577853435945,
+   "lp": "7000",
+   "ltvH": 10734,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "17407941",
+    "borrowBps": 9647,
+    "targetLtv": 2258,
+    "liq": {
+     "t": "frac",
+     "bps": 6616
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 38366.44410847769,
+   "lp": "7000",
+   "ltvH": 9258,
+   "soc": true,
+   "socLtvBps": 9603,
+   "socDebts": "[{\"type\":\"(tuple (aid uint) (scaled uint))\",\"value\":{\"aid\":{\"type\":\"uint\",\"value\":\"6\"},\"scaled\":{\"type\":\"uint\",\"value\":\"109724470\"}}}]",
+   "ok": {
+    "n": 2,
+    "seized": "17407941",
+    "repaid": "6071643926"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "10673745",
+    "borrowBps": 8535,
+    "targetLtv": 2386,
+    "liq": {
+     "t": "frac",
+     "bps": 7732
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 33481.07726347078,
+   "lp": "7000",
+   "ltvH": 9365,
+   "ok": {
+    "n": 1,
+    "seized": "8501900",
+    "repaid": "2593514268"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "22992566",
+    "borrowBps": 7347,
+    "targetLtv": 3402,
+    "liq": {
+     "t": "huge"
+    },
+    "batch": 2,
+    "debtPick": "stx"
+   },
+   "btc1": 26005.76524993498,
+   "lp": "7000",
+   "ltvH": 10402,
+   "err": "runtime:ArithmeticOverflow"
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "11449044",
+    "borrowBps": 4155,
+    "targetLtv": 4081,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 1,
+    "debtPick": "usdc"
+   },
+   "btc1": 13806.020716816725,
+   "lp": "7000",
+   "ltvH": 11056,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "17222490",
+    "borrowBps": 4865,
+    "targetLtv": 143,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 1,
+    "debtPick": "stx"
+   },
+   "btc1": 19289.928267035313,
+   "lp": "4500",
+   "ltvH": 4643,
+   "ok": {
+    "n": 1,
+    "seized": "2474732",
+    "repaid": "1658478719"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "24566301",
+    "borrowBps": 6802,
+    "targetLtv": 2404,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 26631.795952780027,
+   "lp": "7000",
+   "ltvH": 9404,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "11817882",
+    "borrowBps": 7650,
+    "targetLtv": 4722,
+    "liq": {
+     "t": "frac",
+     "bps": 5135
+    },
+    "batch": 3,
+    "debtPick": "usdc"
+   },
+   "btc1": 24029.02590451943,
+   "lp": "7000",
+   "ltvH": 11722,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "219121",
+    "borrowBps": 5774,
+    "targetLtv": 4929,
+    "liq": {
+     "t": "frac",
+     "bps": 3151
+    },
+    "batch": 1,
+    "debtPick": "usdc"
+   },
+   "btc1": 17821.702299681532,
+   "lp": "7000",
+   "ltvH": 11902,
+   "ok": {
+    "n": 1,
+    "seized": "90398",
+    "repaid": "14678634"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "1538077",
+    "borrowBps": 4026,
+    "targetLtv": 2538,
+    "liq": {
+     "t": "huge"
+    },
+    "batch": 3,
+    "debtPick": "usdc"
+   },
+   "btc1": 15541.498772497616,
+   "lp": "7000",
+   "ltvH": 9517,
+   "err": "runtime:ArithmeticOverflow"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "28333668",
+    "borrowBps": 7123,
+    "targetLtv": 4774,
+    "liq": {
+     "t": "frac",
+     "bps": 4332
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 14139.768678994296,
+   "lp": "4500",
+   "ltvH": 9274,
+   "ok": {
+    "n": 2,
+    "seized": "12521346",
+    "repaid": "1609535816"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "18925052",
+    "borrowBps": 2501,
+    "targetLtv": 435,
+    "liq": {
+     "t": "huge"
+    },
+    "batch": 3,
+    "debtPick": "stx"
+   },
+   "btc1": 12385.375162931256,
+   "lp": "7000",
+   "ltvH": 7418,
+   "err": "runtime:ArithmeticOverflow"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "7641783",
+    "borrowBps": 2009,
+    "targetLtv": 1268,
+    "liq": {
+     "t": "frac",
+     "bps": 2560
+    },
+    "batch": 0,
+    "debtPick": "stx"
+   },
+   "btc1": 8946.556652176569,
+   "lp": "7000",
+   "ltvH": 8268,
+   "ok": {
+    "n": 1,
+    "seized": "1779212",
+    "repaid": "144707504"
+   }
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "21628520",
+    "borrowBps": 8907,
+    "targetLtv": 4983,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 17291.479479998317,
+   "lp": "4500",
+   "ltvH": 9483,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "9098120",
+    "borrowBps": 4362,
+    "targetLtv": 1403,
+    "liq": {
+     "t": "frac",
+     "bps": 5699
+    },
+    "batch": 3,
+    "debtPick": "usdc"
+   },
+   "btc1": 19112.950941360676,
+   "lp": "7000",
+   "ltvH": 8384,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "24597982",
+    "borrowBps": 5316,
+    "targetLtv": 3676,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 18333.81542217456,
+   "lp": "7000",
+   "ltvH": 10676,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "29119151",
+    "borrowBps": 4670,
+    "targetLtv": 75,
+    "liq": {
+     "t": "frac",
+     "bps": 4424
+    },
+    "batch": 0,
+    "debtPick": "stx"
+   },
+   "btc1": 18791.966688443616,
+   "lp": "4500",
+   "ltvH": 4575,
+   "ok": {
+    "n": 1,
+    "seized": "2155569",
+    "repaid": "1411730940"
+   }
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "20476550",
+    "borrowBps": 9935,
+    "targetLtv": 4701,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 1,
+    "debtPick": "usdc"
+   },
+   "btc1": 19878.302378337954,
+   "lp": "4500",
+   "ltvH": 9201,
+   "ok": {
+    "n": 1,
+    "seized": "10362267",
+    "repaid": "1872584340"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "23125203",
+    "borrowBps": 4270,
+    "targetLtv": 3021,
+    "liq": {
+     "t": "frac",
+     "bps": 7913
+    },
+    "batch": 3,
+    "debtPick": "stx"
+   },
+   "btc1": 15688.927654498364,
+   "lp": "7000",
+   "ltvH": 9999,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "13914211",
+    "borrowBps": 7132,
+    "targetLtv": 2079,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 1,
+    "debtPick": "usdc"
+   },
+   "btc1": 28923.428118418266,
+   "lp": "7000",
+   "ltvH": 9079,
+   "ok": {
+    "n": 1,
+    "seized": "13895992",
+    "repaid": "3653815722"
+   }
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "6007719",
+    "borrowBps": 9673,
+    "targetLtv": 828,
+    "liq": {
+     "t": "frac",
+     "bps": 129
+    },
+    "batch": 2,
+    "debtPick": "stx"
+   },
+   "btc1": 33422.84562565664,
+   "lp": "4500",
+   "ltvH": 5328,
+   "ok": {
+    "n": 2,
+    "seized": "45420",
+    "repaid": "51883030"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "28337686",
+    "borrowBps": 2438,
+    "targetLtv": 4767,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 1,
+    "debtPick": "stx"
+   },
+   "btc1": 7628.592124762428,
+   "lp": "7000",
+   "ltvH": 11767,
+   "soc": true,
+   "socLtvBps": 11767,
+   "socDebts": "[{\"type\":\"(tuple (aid uint) (scaled uint))\",\"value\":{\"aid\":{\"type\":\"uint\",\"value\":\"6\"},\"scaled\":{\"type\":\"uint\",\"value\":\"568778260\"}}}]",
+   "ok": {
+    "n": 1,
+    "seized": "28337686",
+    "repaid": "1965242256"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "505731",
+    "borrowBps": 8974,
+    "targetLtv": 982,
+    "liq": {
+     "t": "frac",
+     "bps": 3000
+    },
+    "batch": 0,
+    "debtPick": "stx"
+   },
+   "btc1": 41395.27652612531,
+   "lp": "7000",
+   "ltvH": 7982,
+   "ok": {
+    "n": 1,
+    "seized": "133212",
+    "repaid": "50130650"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "24107997",
+    "borrowBps": 6395,
+    "targetLtv": 3054,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 0,
+    "debtPick": "stx"
+   },
+   "btc1": 23419.526783590638,
+   "lp": "7000",
+   "ltvH": 10054,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "12313169",
+    "borrowBps": 7817,
+    "targetLtv": 2147,
+    "liq": {
+     "t": "frac",
+     "bps": 2611
+    },
+    "batch": 1,
+    "debtPick": "usdc"
+   },
+   "btc1": 31465.734972881884,
+   "lp": "7000",
+   "ltvH": 9147,
+   "ok": {
+    "n": 1,
+    "seized": "3234804",
+    "repaid": "925322818"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "11975657",
+    "borrowBps": 9650,
+    "targetLtv": 1196,
+    "liq": {
+     "t": "frac",
+     "bps": 6578
+    },
+    "batch": 2,
+    "debtPick": "stx"
+   },
+   "btc1": 43351.268629460465,
+   "lp": "7000",
+   "ltvH": 8178,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "19291320",
+    "borrowBps": 8683,
+    "targetLtv": 1576,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 1,
+    "debtPick": "stx"
+   },
+   "btc1": 37278.76155822968,
+   "lp": "7000",
+   "ltvH": 8557,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "13669668",
+    "borrowBps": 5480,
+    "targetLtv": 251,
+    "liq": {
+     "t": "frac",
+     "bps": 8978
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 27826.533087770767,
+   "lp": "7000",
+   "ltvH": 7235,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "16529688",
+    "borrowBps": 8975,
+    "targetLtv": 3702,
+    "liq": {
+     "t": "huge"
+    },
+    "batch": 0,
+    "debtPick": "stx"
+   },
+   "btc1": 20144.71576593847,
+   "lp": "4500",
+   "ltvH": 8202,
+   "err": "runtime:ArithmeticOverflow"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "7939003",
+    "borrowBps": 6403,
+    "targetLtv": 767,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 2,
+    "debtPick": "stx"
+   },
+   "btc1": 30353.35100179698,
+   "lp": "7000",
+   "ltvH": 7767,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "15593167",
+    "borrowBps": 8721,
+    "targetLtv": 2036,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 3,
+    "debtPick": "usdc"
+   },
+   "btc1": 35535.83394036781,
+   "lp": "7000",
+   "ltvH": 9036,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "2581917",
+    "borrowBps": 9765,
+    "targetLtv": 2667,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 0,
+    "debtPick": "stx"
+   },
+   "btc1": 25083.10492248162,
+   "lp": "4500",
+   "ltvH": 7167,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "16750946",
+    "borrowBps": 8086,
+    "targetLtv": 358,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 40462.28465287055,
+   "lp": "7000",
+   "ltvH": 7342,
+   "ok": {
+    "n": 1,
+    "seized": "9704849",
+    "repaid": "3600700430"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "29170923",
+    "borrowBps": 9792,
+    "targetLtv": 2306,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 38742.24686883915,
+   "lp": "7000",
+   "ltvH": 9285,
+   "soc": true,
+   "socLtvBps": 9310,
+   "socDebts": "[{\"type\":\"(tuple (aid uint) (scaled uint))\",\"value\":{\"aid\":{\"type\":\"uint\",\"value\":\"6\"},\"scaled\":{\"type\":\"uint\",\"value\":\"244310450\"}}}]",
+   "ok": {
+    "n": 1,
+    "seized": "29090672",
+    "repaid": "10268663039"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "28318890",
+    "borrowBps": 8231,
+    "targetLtv": 1964,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 33808.601106140464,
+   "lp": "7000",
+   "ltvH": 8944,
+   "ok": {
+    "n": 1,
+    "seized": "27861399",
+    "repaid": "8582336739"
+   }
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "1169499",
+    "borrowBps": 2280,
+    "targetLtv": 3606,
+    "liq": {
+     "t": "huge"
+    },
+    "batch": 2,
+    "debtPick": "stx"
+   },
+   "btc1": 5178.150785344535,
+   "lp": "4500",
+   "ltvH": 8106,
+   "err": "runtime:ArithmeticOverflow"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "9510049",
+    "borrowBps": 7199,
+    "targetLtv": 1345,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 1,
+    "debtPick": "usdc"
+   },
+   "btc1": 22674.31155509259,
+   "lp": "4500",
+   "ltvH": 5845,
+   "ok": {
+    "n": 1,
+    "seized": "3057244",
+    "repaid": "630190221"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "20171982",
+    "borrowBps": 8194,
+    "targetLtv": 3493,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 1,
+    "debtPick": "usdc"
+   },
+   "btc1": 28752.309475042326,
+   "lp": "7000",
+   "ltvH": 10493,
+   "soc": true,
+   "socLtvBps": 10493,
+   "socDebts": "[{\"type\":\"(tuple (aid uint) (scaled uint))\",\"value\":{\"aid\":{\"type\":\"uint\",\"value\":\"6\"},\"scaled\":{\"type\":\"uint\",\"value\":\"799515797\"}}}]",
+   "ok": {
+    "n": 1,
+    "seized": "20171982",
+    "repaid": "5272646083"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "24767995",
+    "borrowBps": 3544,
+    "targetLtv": 3470,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 3,
+    "debtPick": "stx"
+   },
+   "btc1": 12463.025369948416,
+   "lp": "7000",
+   "ltvH": 10447,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "6860204",
+    "borrowBps": 9962,
+    "targetLtv": 3531,
+    "liq": {
+     "t": "frac",
+     "bps": 8467
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 34829.991792836976,
+   "lp": "7000",
+   "ltvH": 10531,
+   "ok": {
+    "n": 1,
+    "seized": "6728664",
+    "repaid": "2130539425"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "18372811",
+    "borrowBps": 5816,
+    "targetLtv": -293,
+    "liq": {
+     "t": "huge"
+    },
+    "batch": 1,
+    "debtPick": "stx"
+   },
+   "btc1": 31928.060594617033,
+   "lp": "7000",
+   "ltvH": 6707,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "24653762",
+    "borrowBps": 5794,
+    "targetLtv": 4107,
+    "liq": {
+     "t": "frac",
+     "bps": 6737
+    },
+    "batch": 3,
+    "debtPick": "stx"
+   },
+   "btc1": 12392.905544666377,
+   "lp": "4500",
+   "ltvH": 8607,
+   "err": "runtime:UnwrapFailure"
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "22679288",
+    "borrowBps": 8633,
+    "targetLtv": 1689,
+    "liq": {
+     "t": "frac",
+     "bps": 1431
+    },
+    "batch": 1,
+    "debtPick": "stx"
+   },
+   "btc1": 36582.079667938764,
+   "lp": "7000",
+   "ltvH": 8670,
+   "ok": {
+    "n": 1,
+    "seized": "3095015",
+    "repaid": "1031590273"
+   }
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "15945263",
+    "borrowBps": 9240,
+    "targetLtv": -31,
+    "liq": {
+     "t": "frac",
+     "bps": 8825
+    },
+    "batch": 3,
+    "debtPick": "usdc"
+   },
+   "btc1": 38063.442894703614,
+   "lp": "4500",
+   "ltvH": 4469,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "22096353",
+    "borrowBps": 6842,
+    "targetLtv": 4001,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 14816.973544016812,
+   "lp": "4500",
+   "ltvH": 8501,
+   "ok": {
+    "n": 1,
+    "seized": "10331266",
+    "repaid": "1391619162"
+   }
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "11904459",
+    "borrowBps": 3443,
+    "targetLtv": 957,
+    "liq": {
+     "t": "frac",
+     "bps": 6208
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 11615.275643750776,
+   "lp": "4500",
+   "ltvH": 5457,
+   "ok": {
+    "n": 2,
+    "seized": "3419294",
+    "repaid": "363260458"
+   }
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "29097002",
+    "borrowBps": 3091,
+    "targetLtv": 3407,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 7196.7052817843,
+   "lp": "4500",
+   "ltvH": 7907,
+   "err": "runtime:UnwrapFailure"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "10915380",
+    "borrowBps": 6280,
+    "targetLtv": -345,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 34744.657225770505,
+   "lp": "7000",
+   "ltvH": 6655,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "1445088",
+    "borrowBps": 7369,
+    "targetLtv": 1785,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 0,
+    "debtPick": "stx"
+   },
+   "btc1": 30884.689391860138,
+   "lp": "7000",
+   "ltvH": 8785,
+   "ok": {
+    "n": 1,
+    "seized": "1396461",
+    "repaid": "392084410"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "11147354",
+    "borrowBps": 6093,
+    "targetLtv": 583,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 0,
+    "debtPick": "usdc"
+   },
+   "btc1": 29584.659122263074,
+   "lp": "7000",
+   "ltvH": 7583,
+   "ok": {
+    "n": 1,
+    "seized": "9298348",
+    "repaid": "2500804224"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "12188417",
+    "borrowBps": 2100,
+    "targetLtv": 4923,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 3,
+    "debtPick": "usdc"
+   },
+   "btc1": 6485.003248959235,
+   "lp": "7000",
+   "ltvH": 11923,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "313838",
+    "borrowBps": 7505,
+    "targetLtv": 1509,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 3,
+    "debtPick": "usdc"
+   },
+   "btc1": 32474.959584882945,
+   "lp": "7000",
+   "ltvH": 8509,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "16409982",
+    "borrowBps": 3074,
+    "targetLtv": 25,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 0,
+    "debtPick": "stx"
+   },
+   "btc1": 12506.383195005217,
+   "lp": "4500",
+   "ltvH": 4525,
+   "ok": {
+    "n": 1,
+    "seized": "399567",
+    "repaid": "174560934"
+   }
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "4017787",
+    "borrowBps": 9449,
+    "targetLtv": 2938,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 3,
+    "debtPick": "stx"
+   },
+   "btc1": 35007.677867649116,
+   "lp": "7000",
+   "ltvH": 9916,
+   "err": "{\"type\":\"uint\",\"value\":\"400018\"}"
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "28309562",
+    "borrowBps": 9316,
+    "targetLtv": 765,
+    "liq": {
+     "t": "tiny"
+    },
+    "batch": 3,
+    "debtPick": "usdc"
+   },
+   "btc1": 44173.770178454026,
+   "lp": "7000",
+   "ltvH": 7765,
+   "err": "{\"type\":\"uint\",\"value\":\"400008\"}"
+  },
+  {
+   "a": {
+    "kind": "multi",
+    "coll": "10920731",
+    "borrowBps": 7288,
+    "targetLtv": 1303,
+    "liq": {
+     "t": "huge"
+    },
+    "batch": 2,
+    "debtPick": "usdc"
+   },
+   "btc1": 23120.767428436564,
+   "lp": "4500",
+   "ltvH": 5803,
+   "err": "runtime:ArithmeticOverflow"
+  },
+  {
+   "a": {
+    "kind": "ztok",
+    "coll": "26865157",
+    "borrowBps": 5982,
+    "targetLtv": 4816,
+    "liq": {
+     "t": "frac",
+     "bps": 3926
+    },
+    "batch": 0,
+    "debtPick": "stx"
+   },
+   "btc1": 18640.27752165592,
+   "lp": "7000",
+   "ltvH": 11790,
+   "ok": {
+    "n": 1,
+    "seized": "13678334",
+    "repaid": "2323071274"
+   }
+  },
+  {
+   "a": {
+    "kind": "raw",
+    "coll": "19321106",
+    "borrowBps": 2799,
+    "targetLtv": 632,
+    "liq": {
+     "t": "max"
+    },
+    "batch": 1,
+    "debtPick": "stx"
+   },
+   "btc1": 13503.333202254988,
+   "lp": "7000",
+   "ltvH": 7632,
+   "ok": {
+    "n": 1,
+    "seized": "16220465",
+    "repaid": "1991184968"
+   }
+  }
+ ],
+ "violations": [],
+ "errs": {
+  "{\"type\":\"uint\",\"value\":\"400018\"}": 13,
+  "{\"type\":\"uint\",\"value\":\"400008\"}": 11,
+  "runtime:ArithmeticOverflow": 6,
+  "runtime:UnwrapFailure": 2
+ }
+}

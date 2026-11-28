@@ -1,0 +1,19 @@
+[project]
+name = 'hermetica-hbtc-fv-sim'
+authors = []
+telemetry = false
+cache_dir = '.cache'
+
+[contracts.probe]
+path = 'contracts/probe.clar'
+clarity_version = 4
+epoch = 'latest'
+
+[repl.analysis]
+passes = []
+
+[repl.remote_data]
+enabled = true
+use_mainnet_wallets = true
+api_url = 'https://api.hiro.so'
+initial_height = 9566000

@@ -1,0 +1,15 @@
+
+ RUN  v4.0.18 <repo>/poc
+
+The Vitest environment clarinet defines the "transformMode". This options was deprecated in Vitest 4 and will be removed in the next major version. Please, use "viteEnvironment" instead.
+ ✓ tests/fv-boundaries.test.ts (4 tests) 27422ms
+     ✓ B1 update-window boundary + B2 k consecutive max logs compound at most k x cap  6703ms
+     ✓ B3 negative max log: price drop bounded; covered loss leaves price unchanged  6309ms
+     ✓ B4 admin param changes are not retroactive for snapshotted claim fields  6872ms
+     ✓ B5 redeem-many with duplicate ids pays once; redeem-peg-out-many with a duplicate reverts atomically  7535ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  13:09:56
+   Duration  28.69s (transform 53ms, setup 46ms, import 30ms, tests 27.42s, environment 1.05s)
+

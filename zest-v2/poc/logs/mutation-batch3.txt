@@ -1,0 +1,5 @@
+FV-SUMMARY {"tag":"copy-no-gate-both-s1","runs":30,"ok":13,"soc":2,"skipped":0,"errs":{"{\"type\":\"uint\",\"value\":\"400008\"}":9,"runtime:UnwrapFailure":6,"runtime:ArithmeticOverflow":2},"socLtvMinBps":9636,"multiOk":2,"violations":{}}
+Error: Runtime error while interpreting SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-8-market-fv
+Error occurred in v0-egroup:88:17
+Error: EarlyReturn(AssertionFailed(Tuple((tuple (c u3) (v u0)))))
+ALLDONE

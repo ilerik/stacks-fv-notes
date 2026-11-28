@@ -1,0 +1,8 @@
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "2", "cp": "2", "dp": "2", "S": "2", "A": "2", "ltv": "0", "p": "0", "cf": "2", "dtr": "1/2"}}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SEIZE", "branch": [0, 0, 0], "real": true, "result": "PROVED", "sec": 0.2}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SEIZE", "branch": [0, 0, 1], "real": true, "result": "PROVED", "sec": 0.6}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SEIZE", "branch": [0, 1, 0], "real": true, "result": "PROVED", "sec": 0.1}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SEIZE", "branch": [0, 1, 1], "real": true, "result": "UNKNOWN", "sec": 240.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SEIZE", "branch": [1, 0, 0], "real": true, "result": "PROVED", "sec": 0.7}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SEIZE", "branch": [1, 0, 1], "real": true, "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 8, "dd": 6, "prop": "P-SEIZE", "branch": [1, 1, 0], "real": true, "result": "UNKNOWN", "sec": 240.0}

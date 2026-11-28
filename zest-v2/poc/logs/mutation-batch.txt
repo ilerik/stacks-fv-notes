@@ -1,0 +1,23 @@
+== FV_RUNS=25 npx vitest run tests/fv-combo.test.ts
+FV-SUMMARY {"tag":"deployed-base-s1","runs":25,"outcomes":{"{\"type\":\"uint\",\"value\":\"400015\"}":7,"{\"type\":\"uint\",\"value\":\"400005\"}":16,"ok":2},"okWithDebt":2,"maxLtvLast":4696,"violations":0}
+== FV_MARKET=copy FV_RUNS=30 npx vitest run tests/fv-liq.test.ts
+FV-SUMMARY {"tag":"copy-base-s1","runs":30,"ok":13,"soc":2,"skipped":0,"errs":{"{\"type\":\"uint\",\"value\":\"400008\"}":9,"{\"type\":\"uint\",\"value\":\"400018\"}":7,"runtime:ArithmeticOverflow":1},"socLtvMinBps":9636,"multiOk":2,"violations":{}}
+== FV_MARKET=copy FV_MUT=pen10x FV_RUNS=30 npx vitest run tests/fv-liq.test.ts
+FV-SUMMARY {"tag":"copy-pen10x-s1","runs":30,"ok":13,"soc":3,"skipped":0,"errs":{"{\"type\":\"uint\",\"value\":\"400008\"}":9,"{\"type\":\"uint\",\"value\":\"400018\"}":6,"runtime:ArithmeticOverflow":1,"runtime:UnwrapFailure":1},"socLtvMinBps":9636,"multiOk":2,"violations":{"P-SEIZE":4}}
+FV-SUMMARY " + JSON.stringify(summary));
+== FV_MARKET=copy FV_MUT=sweep-always FV_RUNS=30 npx vitest run tests/fv-liq.test.ts
+FV-SUMMARY {"tag":"copy-sweep-always-s1","runs":30,"ok":13,"soc":8,"skipped":0,"errs":{"{\"type\":\"uint\",\"value\":\"400008\"}":9,"{\"type\":\"uint\",\"value\":\"400018\"}":7,"runtime:ArithmeticOverflow":1},"socLtvMinBps":4815,"multiOk":2,"violations":{"P-SEIZE":11,"P-SOC":2}}
+FV-SUMMARY " + JSON.stringify(summary));
+== FV_MARKET=copy FV_MUT=no-healthy-check FV_RUNS=30 npx vitest run tests/fv-liq.test.ts
+FV-SUMMARY {"tag":"copy-no-healthy-check-s1","runs":30,"ok":13,"soc":2,"skipped":0,"errs":{"{\"type\":\"uint\",\"value\":\"400008\"}":9,"runtime:ArithmeticUnderflow":7,"runtime:ArithmeticOverflow":1},"socLtvMinBps":9636,"multiOk":2,"violations":{}}
+== FV_MARKET=copy FV_RUNS=60 npx vitest run tests/fv-oracle.test.ts
+FV-SUMMARY {"tag":"copy-base-s1","runs":60,"outcomes":{"400012":11,"400015":29,"400022":2,"ok":18},"byFault":{"channel":{"400012":3},"stale":{"400015":8},"as-stx":{"400015":9},"future-edge":{"ok":3},"pubs":{"400012":3},"btc-missing":{"400015":6},"list0":{"400015":5},"none":{"ok":9},"expo-range":{"400012":2},"expo-alt":{"ok":2},"dup":{"400012":2},"conf-edge":{"ok":3},"above-env":{"400012":1},"list2":{"400022":2},"neg":{"400015":1},"extra-unknown":{"ok":1}},"accepted":18,"sameTsAccepted":0,"violations":{}}
+== FV_MARKET=copy FV_MUT=no-monotonic FV_RUNS=120 npx vitest run tests/fv-oracle.test.ts
+FV-SUMMARY {"tag":"copy-no-monotonic-s1","runs":120,"outcomes":{"400012":22,"400015":43,"400022":5,"ok":50},"byFault":{"channel":{"400012":6},"stale":{"400015":9},"as-stx":{"400015":9},"future-edge":{"ok":7},"pubs":{"400012":6},"btc-missing":{"400015":10},"list0":{"400015":7},"none":{"ok":27},"expo-range":{"400012":2},"expo-alt":{"ok":4},"dup":{"400012":6},"conf-edge":{"ok":5},"above-env":{"400012":2},"list2":{"400022":3},"neg":{"400015":4},"extra-unknown":{"ok":4},"bad-sig":{"400022":2},"conf":{"400015":3},"future":{"400015":1},"same-ts-diff-price":{"ok":3}},"accepted":50,"sameTsAccepted":3,"violations":{}}
+== FV_MARKET=copy FV_MUT=no-dup-feed FV_RUNS=120 npx vitest run tests/fv-oracle.test.ts
+FV-SUMMARY {"tag":"copy-no-dup-feed-s1","runs":120,"outcomes":{"400012":16,"400015":43,"400022":5,"ok":56},"byFault":{"channel":{"400012":6},"stale":{"400015":9},"as-stx":{"400015":9},"future-edge":{"ok":7},"pubs":{"400012":6},"btc-missing":{"400015":10},"list0":{"400015":7},"none":{"ok":27},"expo-range":{"400012":2},"expo-alt":{"ok":4},"dup":{"ok":6},"conf-edge":{"ok":5},"above-env":{"400012":2},"list2":{"400022":3},"neg":{"400015":4},"extra-unknown":{"ok":4},"bad-sig":{"400022":2},"conf":{"400015":3},"future":{"400015":1},"same-ts-diff-price":{"ok":3}},"accepted":56,"sameTsAccepted":3,"violations":{"P-INVALID-ACCEPTED":6}}
+FV-SUMMARY " + JSON.stringify(summary));
+== FV_MARKET=copy FV_MUT=no-borrow-health FV_RUNS=25 npx vitest run tests/fv-combo.test.ts
+FV-SUMMARY {"tag":"copy-no-borrow-health-s1","runs":25,"outcomes":{"ok":9,"{\"type\":\"uint\",\"value\":\"400005\"}":13,"{\"type\":\"uint\",\"value\":\"400015\"}":3},"okWithDebt":9,"maxLtvLast":6278,"violations":5}
+FV-SUMMARY " + JSON.stringify(summary));
+ALLDONE

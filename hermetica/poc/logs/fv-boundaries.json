@@ -1,0 +1,81 @@
+{
+ "B1_before": {
+  "tBefore": "1795548824",
+  "deadline": "1795550466",
+  "res": {
+   "type": "uint",
+   "value": "102011"
+  }
+ },
+ "B1_accepted": {
+  "acceptedAt": "1795550634",
+  "L0": "1795471266",
+  "W": "79200",
+  "slack": "168"
+ },
+ "B2": {
+  "series": [
+   "102175975",
+   "102224509",
+   "102273067",
+   "102321649",
+   "102370255",
+   "102418886"
+  ],
+  "perLogBps": [
+   4.75,
+   4.75,
+   4.75,
+   4.75,
+   4.75
+  ]
+ },
+ "B3": {
+  "maxR": "2196231",
+  "rfBalance": "13483913",
+  "res": {
+   "type": "bool",
+   "value": true
+  },
+  "p0": "102175975",
+  "p1": "102175975",
+  "dropBps": 0
+ },
+ "B4_req_exit": {
+  "type": "bool",
+  "value": true
+ },
+ "B4_req_cd": {
+  "type": "bool",
+  "value": true
+ },
+ "B4_conf_exit": {
+  "type": "bool",
+  "value": true
+ },
+ "B4_conf_cd": {
+  "type": "bool",
+  "value": true
+ },
+ "B4": {
+  "feeBpsBefore": "0",
+  "feeBpsAfter": "0",
+  "tsBefore": "1795799634",
+  "tsAfter": "1795799634",
+  "exitFeeNow": "50",
+  "cooldownNow": "2592000",
+  "redeem": {
+   "assets": "9999999",
+   "net": "9999999"
+  }
+ },
+ "B5_pegout_dup": {
+  "type": "uint",
+  "value": "103003"
+ },
+ "B5_redeem_many": {
+  "items": "{\"type\":\"(list 5 (response uint UnknownType))\",\"value\":[{\"type\":\"(response uint UnknownType)\",\"value\":{\"type\":\"uint\",\"value\":\"4975000\"},\"success\":true},{\"type\":\"(response UnknownType uint)\",\"value\":{\"type\":\"uint\",\"value\":\"103003\"},\"success\":false},{\"type\":\"(response uint UnknownType)\",\"value\":{\"type\":\"uint\",\"value\":\"2487500\"},\"success\":true},{\"type\":\"(response UnknownType uint)\",\"value\":{\"type\":\"uint\",\"value\":\"103003\"},\"success\":false},{\"type\":\"(response UnknownType uint)\",\"value\":{\"type\":\"uint\",\"value\":\"103003\"},\"success\":false}]}",
+  "got": "7462500",
+  "vaultDelta": "7499998"
+ }
+}

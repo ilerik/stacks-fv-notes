@@ -1,0 +1,4 @@
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "1000002", "cp": "2", "dp": "2", "S": "1000000", "A": "1000001", "ltv": "2", "p": "1", "cf": "1000002", "dtr": "1000000"}}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-SEIZE", "result": "UNKNOWN", "sec": 456.9}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 6, "prop": "P-SWEEP", "result": "PROVED", "sec": 0.0}
+{"mut": "baseline", "params": "generic", "cd": 6, "dd": 8, "prop": "NON-VACUOUS", "result": "OK", "witness": {"B": "1", "cp": "1000002", "dp": "2", "S": "50000000", "A": "50000001", "ltv": "1", "p": "1", "cf": "1", "dtr": "50000000"}}

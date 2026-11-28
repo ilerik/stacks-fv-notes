@@ -1,0 +1,96 @@
+{
+ "D1 deposit never lowers share price": {
+  "status": "PROVED",
+  "cex": null,
+  "note": "vault.deposit L73-91; convert-to-shares state L201-211"
+ },
+ "D2 deposit never favours depositor: value(minted shares at post-price) <= assets paid": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "D2b deposit never favours depositor: value(minted shares at pre-price) <= assets paid": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "D4 min-deposit (100 sats) always mints >0 shares (unconstrained price)": {
+  "status": "COUNTEREXAMPLE",
+  "cex": {
+   "N": 101,
+   "S": 1,
+   "a": 100
+  },
+  "note": "expected counterexample only when N/S > 100, i.e. share price > 100x"
+ },
+ "D4' min-deposit always mints >0 shares when price <= 100x": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "D5 zero-supply re-entry: first depositor's price >= 1.0 (captures residual)": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "F1 fund-claim assets never exceed net assets (no underflow, solvency)": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "F2 fund-claim never lowers share price for remaining holders": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "F2b fund-claim payout <= pro-rata share (rounding favours vault)": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "S1 settle-pending leaves net assets and share price unchanged": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "R1 profit log never lowers share price": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "R2 covered loss: net assets (hence price) unchanged": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "R3 passing check-max-deviation(7) => |p'-p|*1e4 < 8*p": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "R4 three accepted logs after t0 are spaced >= W each (no same-window compounding)": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "RM1 if net transfer succeeds, fee transfer cannot fail on balance (no half-redeem)": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "RM2 invariant I-V preserved by a full redeem": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "RM3 invariant I-V preserved by fund (V += A, funded += A)": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ },
+ "RM4 fee = assets*fee_bps/1e4 <= assets for fee_bps <= 200": {
+  "status": "PROVED",
+  "cex": null,
+  "note": null
+ }
+}

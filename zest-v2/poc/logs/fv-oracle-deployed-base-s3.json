@@ -1,0 +1,3898 @@
+{
+ "summary": {
+  "tag": "deployed-base-s3",
+  "runs": 200,
+  "outcomes": {
+   "400012": 43,
+   "400015": 50,
+   "400022": 18,
+   "ok": 89
+  },
+  "byFault": {
+   "future": {
+    "400015": 5
+   },
+   "none": {
+    "ok": 44
+   },
+   "neg": {
+    "400015": 6
+   },
+   "stale-edge": {
+    "ok": 7
+   },
+   "channel": {
+    "400012": 11
+   },
+   "expo-range": {
+    "400012": 6
+   },
+   "conf": {
+    "400015": 8
+   },
+   "stale": {
+    "400015": 6
+   },
+   "pubs": {
+    "400012": 7
+   },
+   "list2": {
+    "400022": 8
+   },
+   "dup": {
+    "400012": 14
+   },
+   "conf-edge": {
+    "ok": 10
+   },
+   "same-ts-diff-price": {
+    "ok": 8
+   },
+   "list0": {
+    "400015": 11
+   },
+   "above-env": {
+    "400012": 4
+   },
+   "as-stx": {
+    "400015": 7
+   },
+   "expo-alt": {
+    "400012": 1,
+    "ok": 6
+   },
+   "extra-unknown": {
+    "ok": 8
+   },
+   "bad-sig": {
+    "400022": 10
+   },
+   "btc-missing": {
+    "400015": 2
+   },
+   "replay-older": {
+    "400015": 5
+   },
+   "future-edge": {
+    "ok": 6
+   }
+  },
+  "accepted": 89,
+  "sameTsAccepted": 8,
+  "violations": {}
+ },
+ "setup": {
+  "market": "SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-8-market",
+  "mutation": null
+ },
+ "runs": [
+  {
+   "a": {
+    "fault": "future",
+    "age": 24,
+    "priceMul": 1000,
+    "usdcAge": 60,
+    "pick": 477,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": -118,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795759159000000",
+   "tPred": "1795759159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 99,
+    "priceMul": 971,
+    "usdcAge": 110,
+    "pick": 347,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 99,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5988545400000",
+   "nU": "100000000",
+   "tExec": "1795760359000000",
+   "tPred": "1795760359000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 19,
+    "priceMul": 956,
+    "usdcAge": 20,
+    "pick": 327,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 19,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5896034400000",
+   "nU": "100000000",
+   "tExec": "1795761559000000",
+   "tPred": "1795761559000000"
+  },
+  {
+   "a": {
+    "fault": "neg",
+    "age": 68,
+    "priceMul": 902,
+    "usdcAge": 98,
+    "pick": 408,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 68,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795763359000000",
+   "tPred": "1795763359000000"
+  },
+  {
+   "a": {
+    "fault": "stale-edge",
+    "age": 40,
+    "priceMul": 947,
+    "usdcAge": 86,
+    "pick": 451,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 120,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5840527800000",
+   "nU": "100000000",
+   "tExec": "1795764559000000",
+   "tPred": "1795764559000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 63,
+    "priceMul": 1073,
+    "usdcAge": 42,
+    "pick": 405,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 63,
+   "channel": 2,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795765159000000",
+   "tPred": "1795765159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 54,
+    "priceMul": 1051,
+    "usdcAge": 76,
+    "pick": 767,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 54,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6481937400000",
+   "nU": "100000000",
+   "tExec": "1795766359000000",
+   "tPred": "1795766359000000"
+  },
+  {
+   "a": {
+    "fault": "expo-range",
+    "age": 86,
+    "priceMul": 935,
+    "usdcAge": 97,
+    "pick": 395,
+    "advance": 2
+   },
+   "expo": -27,
+   "age": 86,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795767559000000",
+   "tPred": "1795767559000000"
+  },
+  {
+   "a": {
+    "fault": "conf",
+    "age": 107,
+    "priceMul": 981,
+    "usdcAge": 82,
+    "pick": 47,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 107,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795768159000000",
+   "tPred": "1795768159000000"
+  },
+  {
+   "a": {
+    "fault": "stale",
+    "age": 72,
+    "priceMul": 1063,
+    "usdcAge": 67,
+    "pick": 481,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 202,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795769359000000",
+   "tPred": "1795769359000000"
+  },
+  {
+   "a": {
+    "fault": "pubs",
+    "age": 2,
+    "priceMul": 1070,
+    "usdcAge": 39,
+    "pick": 613,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 2,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795769959000000",
+   "tPred": "1795769959000000"
+  },
+  {
+   "a": {
+    "fault": "list2",
+    "age": 34,
+    "priceMul": 1084,
+    "usdcAge": 7,
+    "pick": 489,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 34,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795770559000000",
+   "tPred": "1795770559000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 28,
+    "priceMul": 1066,
+    "usdcAge": 63,
+    "pick": 285,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 28,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6574448400000",
+   "nU": "100000000",
+   "tExec": "1795771159000000",
+   "tPred": "1795771159000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 84,
+    "priceMul": 916,
+    "usdcAge": 41,
+    "pick": 699,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 84,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795772959000000",
+   "tPred": "1795772959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 103,
+    "priceMul": 1036,
+    "usdcAge": 21,
+    "pick": 458,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 103,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6389426400000",
+   "nU": "100000000",
+   "tExec": "1795774159000000",
+   "tPred": "1795774159000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 76,
+    "priceMul": 1078,
+    "usdcAge": 74,
+    "pick": 961,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 76,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6648457200000",
+   "nU": "100000000",
+   "tExec": "1795775959000000",
+   "tPred": "1795775959000000"
+  },
+  {
+   "a": {
+    "fault": "pubs",
+    "age": 29,
+    "priceMul": 1030,
+    "usdcAge": 106,
+    "pick": 239,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 29,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795777159000000",
+   "tPred": "1795777159000000"
+  },
+  {
+   "a": {
+    "fault": "same-ts-diff-price",
+    "age": 16,
+    "priceMul": 1058,
+    "usdcAge": 43,
+    "pick": 612,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 16,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6851364660000",
+   "nU": "100000000",
+   "tExec": "1795778369000000",
+   "tPred": "1795778369000000"
+  },
+  {
+   "a": {
+    "fault": "neg",
+    "age": 66,
+    "priceMul": 1100,
+    "usdcAge": 89,
+    "pick": 821,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 66,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795780159000000",
+   "tPred": "1795780159000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 7,
+    "priceMul": 961,
+    "usdcAge": 21,
+    "pick": 26,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 7,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5926871400000",
+   "nU": "100000000",
+   "tExec": "1795781359000000",
+   "tPred": "1795781359000000"
+  },
+  {
+   "a": {
+    "fault": "stale",
+    "age": 26,
+    "priceMul": 933,
+    "usdcAge": 9,
+    "pick": 580,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 301,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795782559000000",
+   "tPred": "1795782559000000"
+  },
+  {
+   "a": {
+    "fault": "future",
+    "age": 99,
+    "priceMul": 1046,
+    "usdcAge": 43,
+    "pick": 246,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": -67,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795783759000000",
+   "tPred": "1795783759000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 34,
+    "priceMul": 1091,
+    "usdcAge": 37,
+    "pick": 384,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 34,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795784359000000",
+   "tPred": "1795784359000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 14,
+    "priceMul": 971,
+    "usdcAge": 3,
+    "pick": 352,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 14,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795785559000000",
+   "tPred": "1795785559000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 54,
+    "priceMul": 1043,
+    "usdcAge": 54,
+    "pick": 327,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 54,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795786759000000",
+   "tPred": "1795786759000000"
+  },
+  {
+   "a": {
+    "fault": "list2",
+    "age": 0,
+    "priceMul": 988,
+    "usdcAge": 73,
+    "pick": 217,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 0,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795788559000000",
+   "tPred": "1795788559000000"
+  },
+  {
+   "a": {
+    "fault": "expo-range",
+    "age": 6,
+    "priceMul": 1003,
+    "usdcAge": 38,
+    "pick": 899,
+    "advance": 2
+   },
+   "expo": -27,
+   "age": 6,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795789759000000",
+   "tPred": "1795789759000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 25,
+    "priceMul": 1064,
+    "usdcAge": 1,
+    "pick": 481,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 25,
+   "channel": 2,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795790959000000",
+   "tPred": "1795790959000000"
+  },
+  {
+   "a": {
+    "fault": "above-env",
+    "age": 58,
+    "priceMul": 1070,
+    "usdcAge": 16,
+    "pick": 966,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 58,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795791559000000",
+   "tPred": "1795791559000000"
+  },
+  {
+   "a": {
+    "fault": "stale-edge",
+    "age": 51,
+    "priceMul": 940,
+    "usdcAge": 33,
+    "pick": 255,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 120,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5797356000000",
+   "nU": "100000000",
+   "tExec": "1795792759000000",
+   "tPred": "1795792759000000"
+  },
+  {
+   "a": {
+    "fault": "stale-edge",
+    "age": 61,
+    "priceMul": 1091,
+    "usdcAge": 59,
+    "pick": 70,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 120,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6728633400000",
+   "nU": "100000000",
+   "tExec": "1795793959000000",
+   "tPred": "1795793959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 24,
+    "priceMul": 1040,
+    "usdcAge": 79,
+    "pick": 150,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 24,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6414096000000",
+   "nU": "100000000",
+   "tExec": "1795794559000000",
+   "tPred": "1795794559000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 54,
+    "priceMul": 1089,
+    "usdcAge": 25,
+    "pick": 317,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 54,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6716298600000",
+   "nU": "100000000",
+   "tExec": "1795795159000000",
+   "tPred": "1795795159000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 78,
+    "priceMul": 1062,
+    "usdcAge": 72,
+    "pick": 124,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 78,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6549778800000",
+   "nU": "100000000",
+   "tExec": "1795796959000000",
+   "tPred": "1795796959000000"
+  },
+  {
+   "a": {
+    "fault": "above-env",
+    "age": 49,
+    "priceMul": 943,
+    "usdcAge": 99,
+    "pick": 359,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 49,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795798159000000",
+   "tPred": "1795798159000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 14,
+    "priceMul": 950,
+    "usdcAge": 61,
+    "pick": 630,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 14,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795799359000000",
+   "tPred": "1795799359000000"
+  },
+  {
+   "a": {
+    "fault": "as-stx",
+    "age": 81,
+    "priceMul": 953,
+    "usdcAge": 85,
+    "pick": 639,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 81,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795799959000000",
+   "tPred": "1795799959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 31,
+    "priceMul": 993,
+    "usdcAge": 33,
+    "pick": 525,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 31,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6124228200000",
+   "nU": "100000000",
+   "tExec": "1795801759000000",
+   "tPred": "1795801759000000"
+  },
+  {
+   "a": {
+    "fault": "future",
+    "age": 75,
+    "priceMul": 1064,
+    "usdcAge": 75,
+    "pick": 733,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": -74,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795803559000000",
+   "tPred": "1795803559000000"
+  },
+  {
+   "a": {
+    "fault": "conf",
+    "age": 11,
+    "priceMul": 981,
+    "usdcAge": 51,
+    "pick": 348,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 11,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795805359000000",
+   "tPred": "1795805359000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 81,
+    "priceMul": 1018,
+    "usdcAge": 61,
+    "pick": 598,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 81,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6278413200000",
+   "nU": "100000000",
+   "tExec": "1795807159000000",
+   "tPred": "1795807159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 26,
+    "priceMul": 1006,
+    "usdcAge": 23,
+    "pick": 435,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 26,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6204404400000",
+   "nU": "100000000",
+   "tExec": "1795808359000000",
+   "tPred": "1795808359000000"
+  },
+  {
+   "a": {
+    "fault": "expo-alt",
+    "age": 4,
+    "priceMul": 985,
+    "usdcAge": 44,
+    "pick": 282,
+    "advance": 2
+   },
+   "expo": -12,
+   "age": 4,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6074889000000",
+   "nU": "100000000",
+   "tExec": "1795809559000000",
+   "tPred": "1795809559000000"
+  },
+  {
+   "a": {
+    "fault": "as-stx",
+    "age": 81,
+    "priceMul": 995,
+    "usdcAge": 88,
+    "pick": 776,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 81,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795810759000000",
+   "tPred": "1795810759000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 12,
+    "priceMul": 921,
+    "usdcAge": 33,
+    "pick": 715,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 12,
+   "channel": 0,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795812559000000",
+   "tPred": "1795812559000000"
+  },
+  {
+   "a": {
+    "fault": "neg",
+    "age": 11,
+    "priceMul": 1063,
+    "usdcAge": 82,
+    "pick": 436,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 11,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795813159000000",
+   "tPred": "1795813159000000"
+  },
+  {
+   "a": {
+    "fault": "extra-unknown",
+    "age": 30,
+    "priceMul": 979,
+    "usdcAge": 72,
+    "pick": 927,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 30,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6037884600000",
+   "nU": "100000000",
+   "tExec": "1795814959000000",
+   "tPred": "1795814959000000"
+  },
+  {
+   "a": {
+    "fault": "conf",
+    "age": 35,
+    "priceMul": 1015,
+    "usdcAge": 61,
+    "pick": 572,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 35,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795815559000000",
+   "tPred": "1795815559000000"
+  },
+  {
+   "a": {
+    "fault": "extra-unknown",
+    "age": 8,
+    "priceMul": 924,
+    "usdcAge": 9,
+    "pick": 514,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 8,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5698677600000",
+   "nU": "100000000",
+   "tExec": "1795816159000000",
+   "tPred": "1795816159000000"
+  },
+  {
+   "a": {
+    "fault": "same-ts-diff-price",
+    "age": 27,
+    "priceMul": 933,
+    "usdcAge": 81,
+    "pick": 26,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 27,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6041893410000",
+   "nU": "100000000",
+   "tExec": "1795817969000000",
+   "tPred": "1795817969000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 31,
+    "priceMul": 927,
+    "usdcAge": 91,
+    "pick": 283,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 31,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795819159000000",
+   "tPred": "1795819159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 7,
+    "priceMul": 911,
+    "usdcAge": 86,
+    "pick": 345,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 7,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5618501400000",
+   "nU": "100000000",
+   "tExec": "1795820359000000",
+   "tPred": "1795820359000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 25,
+    "priceMul": 1037,
+    "usdcAge": 2,
+    "pick": 122,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 25,
+   "channel": 3,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795820959000000",
+   "tPred": "1795820959000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 54,
+    "priceMul": 1046,
+    "usdcAge": 0,
+    "pick": 492,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 54,
+   "channel": 3,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795822759000000",
+   "tPred": "1795822759000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 12,
+    "priceMul": 965,
+    "usdcAge": 88,
+    "pick": 100,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 12,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5951541000000",
+   "nU": "100000000",
+   "tExec": "1795823359000000",
+   "tPred": "1795823359000000"
+  },
+  {
+   "a": {
+    "fault": "same-ts-diff-price",
+    "age": 83,
+    "priceMul": 1070,
+    "usdcAge": 106,
+    "pick": 71,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 83,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6929073900000",
+   "nU": "100000000",
+   "tExec": "1795823969000000",
+   "tPred": "1795823969000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 66,
+    "priceMul": 906,
+    "usdcAge": 8,
+    "pick": 717,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 66,
+   "channel": 2,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795825159000000",
+   "tPred": "1795825159000000"
+  },
+  {
+   "a": {
+    "fault": "expo-alt",
+    "age": 89,
+    "priceMul": 1047,
+    "usdcAge": 28,
+    "pick": 199,
+    "advance": 3
+   },
+   "expo": 0,
+   "age": 89,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795826959000000",
+   "tPred": "1795826959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 67,
+    "priceMul": 1022,
+    "usdcAge": 98,
+    "pick": 578,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 67,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6303082800000",
+   "nU": "100000000",
+   "tExec": "1795828159000000",
+   "tPred": "1795828159000000"
+  },
+  {
+   "a": {
+    "fault": "future",
+    "age": 79,
+    "priceMul": 945,
+    "usdcAge": 81,
+    "pick": 182,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": -63,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795828759000000",
+   "tPred": "1795828759000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 64,
+    "priceMul": 934,
+    "usdcAge": 2,
+    "pick": 162,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 64,
+   "channel": 3,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795829359000000",
+   "tPred": "1795829359000000"
+  },
+  {
+   "a": {
+    "fault": "neg",
+    "age": 5,
+    "priceMul": 997,
+    "usdcAge": 74,
+    "pick": 665,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 5,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795829959000000",
+   "tPred": "1795829959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 7,
+    "priceMul": 921,
+    "usdcAge": 101,
+    "pick": 129,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 7,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5680175400000",
+   "nU": "100000000",
+   "tExec": "1795830559000000",
+   "tPred": "1795830559000000"
+  },
+  {
+   "a": {
+    "fault": "expo-alt",
+    "age": 71,
+    "priceMul": 1023,
+    "usdcAge": 51,
+    "pick": 665,
+    "advance": 3
+   },
+   "expo": -6,
+   "age": 71,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6309250200000",
+   "nU": "100000000",
+   "tExec": "1795832359000000",
+   "tPred": "1795832359000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 110,
+    "priceMul": 1032,
+    "usdcAge": 83,
+    "pick": 441,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 110,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6364756800000",
+   "nU": "100000000",
+   "tExec": "1795832959000000",
+   "tPred": "1795832959000000"
+  },
+  {
+   "a": {
+    "fault": "btc-missing",
+    "age": 48,
+    "priceMul": 1015,
+    "usdcAge": 6,
+    "pick": 991,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 48,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795833559000000",
+   "tPred": "1795833559000000"
+  },
+  {
+   "a": {
+    "fault": "extra-unknown",
+    "age": 47,
+    "priceMul": 934,
+    "usdcAge": 101,
+    "pick": 259,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 47,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5760351600000",
+   "nU": "100000000",
+   "tExec": "1795834759000000",
+   "tPred": "1795834759000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 107,
+    "priceMul": 982,
+    "usdcAge": 88,
+    "pick": 779,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 107,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6056386800000",
+   "nU": "100000000",
+   "tExec": "1795835959000000",
+   "tPred": "1795835959000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 14,
+    "priceMul": 973,
+    "usdcAge": 52,
+    "pick": 722,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 14,
+   "channel": 5,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795836559000000",
+   "tPred": "1795836559000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 9,
+    "priceMul": 999,
+    "usdcAge": 36,
+    "pick": 496,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 9,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6161232600000",
+   "nU": "100000000",
+   "tExec": "1795838359000000",
+   "tPred": "1795838359000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 43,
+    "priceMul": 905,
+    "usdcAge": 66,
+    "pick": 245,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 43,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795840159000000",
+   "tPred": "1795840159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 85,
+    "priceMul": 1019,
+    "usdcAge": 26,
+    "pick": 329,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 85,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6284580600000",
+   "nU": "100000000",
+   "tExec": "1795841359000000",
+   "tPred": "1795841359000000"
+  },
+  {
+   "a": {
+    "fault": "replay-older",
+    "age": 25,
+    "priceMul": 1020,
+    "usdcAge": 53,
+    "pick": 275,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 25,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795843169000000",
+   "tPred": "1795843169000000"
+  },
+  {
+   "a": {
+    "fault": "same-ts-diff-price",
+    "age": 61,
+    "priceMul": 1054,
+    "usdcAge": 27,
+    "pick": 753,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 61,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6825461580000",
+   "nU": "100000000",
+   "tExec": "1795844369000000",
+   "tPred": "1795844369000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 101,
+    "priceMul": 1021,
+    "usdcAge": 39,
+    "pick": 602,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 101,
+   "channel": 3,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795845559000000",
+   "tPred": "1795845559000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 37,
+    "priceMul": 933,
+    "usdcAge": 69,
+    "pick": 911,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 37,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795847359000000",
+   "tPred": "1795847359000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 75,
+    "priceMul": 1087,
+    "usdcAge": 109,
+    "pick": 167,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 75,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6703963800000",
+   "nU": "100000000",
+   "tExec": "1795847959000000",
+   "tPred": "1795847959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 48,
+    "priceMul": 1026,
+    "usdcAge": 42,
+    "pick": 149,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 48,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6327752400000",
+   "nU": "100000000",
+   "tExec": "1795848559000000",
+   "tPred": "1795848559000000"
+  },
+  {
+   "a": {
+    "fault": "replay-older",
+    "age": 47,
+    "priceMul": 1074,
+    "usdcAge": 71,
+    "pick": 636,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 47,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795849169000000",
+   "tPred": "1795849169000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 47,
+    "priceMul": 1061,
+    "usdcAge": 20,
+    "pick": 319,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 47,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6543611400000",
+   "nU": "100000000",
+   "tExec": "1795850359000000",
+   "tPred": "1795850359000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 106,
+    "priceMul": 1023,
+    "usdcAge": 74,
+    "pick": 607,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 106,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795851559000000",
+   "tPred": "1795851559000000"
+  },
+  {
+   "a": {
+    "fault": "same-ts-diff-price",
+    "age": 21,
+    "priceMul": 969,
+    "usdcAge": 107,
+    "pick": 151,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 21,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6275021130000",
+   "nU": "100000000",
+   "tExec": "1795852169000000",
+   "tPred": "1795852169000000"
+  },
+  {
+   "a": {
+    "fault": "list2",
+    "age": 104,
+    "priceMul": 921,
+    "usdcAge": 99,
+    "pick": 332,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 104,
+   "channel": 3,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795853959000000",
+   "tPred": "1795853959000000"
+  },
+  {
+   "a": {
+    "fault": "pubs",
+    "age": 5,
+    "priceMul": 938,
+    "usdcAge": 7,
+    "pick": 592,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 5,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795854559000000",
+   "tPred": "1795854559000000"
+  },
+  {
+   "a": {
+    "fault": "future-edge",
+    "age": 71,
+    "priceMul": 993,
+    "usdcAge": 57,
+    "pick": 559,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": -60,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6124228200000",
+   "nU": "100000000",
+   "tExec": "1795855159000000",
+   "tPred": "1795855159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 4,
+    "priceMul": 1012,
+    "usdcAge": 70,
+    "pick": 557,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 4,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6241408800000",
+   "nU": "100000000",
+   "tExec": "1795856959000000",
+   "tPred": "1795856959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 78,
+    "priceMul": 1077,
+    "usdcAge": 5,
+    "pick": 968,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 78,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6642289800000",
+   "nU": "100000000",
+   "tExec": "1795858759000000",
+   "tPred": "1795858759000000"
+  },
+  {
+   "a": {
+    "fault": "expo-alt",
+    "age": 24,
+    "priceMul": 1026,
+    "usdcAge": 88,
+    "pick": 773,
+    "advance": 1
+   },
+   "expo": -14,
+   "age": 24,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6327752400000",
+   "nU": "100000000",
+   "tExec": "1795859359000000",
+   "tPred": "1795859359000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 88,
+    "priceMul": 928,
+    "usdcAge": 95,
+    "pick": 617,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 88,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795860559000000",
+   "tPred": "1795860559000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 11,
+    "priceMul": 1005,
+    "usdcAge": 95,
+    "pick": 810,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 11,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795861759000000",
+   "tPred": "1795861759000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 82,
+    "priceMul": 1054,
+    "usdcAge": 106,
+    "pick": 482,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 82,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6500439600000",
+   "nU": "100000000",
+   "tExec": "1795862959000000",
+   "tPred": "1795862959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 107,
+    "priceMul": 999,
+    "usdcAge": 56,
+    "pick": 310,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 107,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6161232600000",
+   "nU": "100000000",
+   "tExec": "1795864759000000",
+   "tPred": "1795864759000000"
+  },
+  {
+   "a": {
+    "fault": "list2",
+    "age": 3,
+    "priceMul": 903,
+    "usdcAge": 65,
+    "pick": 873,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 3,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795865959000000",
+   "tPred": "1795865959000000"
+  },
+  {
+   "a": {
+    "fault": "extra-unknown",
+    "age": 17,
+    "priceMul": 1022,
+    "usdcAge": 16,
+    "pick": 894,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 17,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6303082800000",
+   "nU": "100000000",
+   "tExec": "1795867759000000",
+   "tPred": "1795867759000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 11,
+    "priceMul": 972,
+    "usdcAge": 22,
+    "pick": 883,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 11,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5994712800000",
+   "nU": "100000000",
+   "tExec": "1795868359000000",
+   "tPred": "1795868359000000"
+  },
+  {
+   "a": {
+    "fault": "pubs",
+    "age": 72,
+    "priceMul": 1047,
+    "usdcAge": 103,
+    "pick": 747,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 72,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795868959000000",
+   "tPred": "1795868959000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 97,
+    "priceMul": 1085,
+    "usdcAge": 42,
+    "pick": 219,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 97,
+   "channel": 0,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795869559000000",
+   "tPred": "1795869559000000"
+  },
+  {
+   "a": {
+    "fault": "stale-edge",
+    "age": 11,
+    "priceMul": 970,
+    "usdcAge": 11,
+    "pick": 965,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 120,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5982378000000",
+   "nU": "100000000",
+   "tExec": "1795870159000000",
+   "tPred": "1795870159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 37,
+    "priceMul": 1083,
+    "usdcAge": 27,
+    "pick": 5,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 37,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6679294200000",
+   "nU": "100000000",
+   "tExec": "1795870759000000",
+   "tPred": "1795870759000000"
+  },
+  {
+   "a": {
+    "fault": "future-edge",
+    "age": 5,
+    "priceMul": 1077,
+    "usdcAge": 10,
+    "pick": 527,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": -60,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6642289800000",
+   "nU": "100000000",
+   "tExec": "1795871359000000",
+   "tPred": "1795871359000000"
+  },
+  {
+   "a": {
+    "fault": "stale-edge",
+    "age": 21,
+    "priceMul": 920,
+    "usdcAge": 39,
+    "pick": 841,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 120,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5674008000000",
+   "nU": "100000000",
+   "tExec": "1795872559000000",
+   "tPred": "1795872559000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 55,
+    "priceMul": 943,
+    "usdcAge": 78,
+    "pick": 317,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 55,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5815858200000",
+   "nU": "100000000",
+   "tExec": "1795873159000000",
+   "tPred": "1795873159000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 20,
+    "priceMul": 907,
+    "usdcAge": 102,
+    "pick": 457,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 20,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795874359000000",
+   "tPred": "1795874359000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 103,
+    "priceMul": 1032,
+    "usdcAge": 26,
+    "pick": 739,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 103,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795876159000000",
+   "tPred": "1795876159000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 97,
+    "priceMul": 935,
+    "usdcAge": 0,
+    "pick": 953,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 97,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795877959000000",
+   "tPred": "1795877959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 74,
+    "priceMul": 1019,
+    "usdcAge": 63,
+    "pick": 241,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 74,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6284580600000",
+   "nU": "100000000",
+   "tExec": "1795878559000000",
+   "tPred": "1795878559000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 46,
+    "priceMul": 977,
+    "usdcAge": 36,
+    "pick": 881,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 46,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795880359000000",
+   "tPred": "1795880359000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 56,
+    "priceMul": 1047,
+    "usdcAge": 1,
+    "pick": 366,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 56,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795880959000000",
+   "tPred": "1795880959000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 64,
+    "priceMul": 912,
+    "usdcAge": 50,
+    "pick": 264,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 64,
+   "channel": 1,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795881559000000",
+   "tPred": "1795881559000000"
+  },
+  {
+   "a": {
+    "fault": "future",
+    "age": 64,
+    "priceMul": 901,
+    "usdcAge": 55,
+    "pick": 184,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": -65,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795882759000000",
+   "tPred": "1795882759000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 77,
+    "priceMul": 925,
+    "usdcAge": 26,
+    "pick": 34,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 77,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5704845000000",
+   "nU": "100000000",
+   "tExec": "1795883959000000",
+   "tPred": "1795883959000000"
+  },
+  {
+   "a": {
+    "fault": "conf",
+    "age": 98,
+    "priceMul": 915,
+    "usdcAge": 17,
+    "pick": 804,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 98,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795885759000000",
+   "tPred": "1795885759000000"
+  },
+  {
+   "a": {
+    "fault": "future-edge",
+    "age": 29,
+    "priceMul": 984,
+    "usdcAge": 65,
+    "pick": 334,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": -60,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6068721600000",
+   "nU": "100000000",
+   "tExec": "1795887559000000",
+   "tPred": "1795887559000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 77,
+    "priceMul": 1025,
+    "usdcAge": 57,
+    "pick": 6,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 77,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6321585000000",
+   "nU": "100000000",
+   "tExec": "1795888759000000",
+   "tPred": "1795888759000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 87,
+    "priceMul": 986,
+    "usdcAge": 93,
+    "pick": 152,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 87,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795889959000000",
+   "tPred": "1795889959000000"
+  },
+  {
+   "a": {
+    "fault": "neg",
+    "age": 107,
+    "priceMul": 1033,
+    "usdcAge": 45,
+    "pick": 553,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 107,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795891159000000",
+   "tPred": "1795891159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 20,
+    "priceMul": 956,
+    "usdcAge": 29,
+    "pick": 391,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 20,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5896034400000",
+   "nU": "100000000",
+   "tExec": "1795891759000000",
+   "tPred": "1795891759000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 65,
+    "priceMul": 911,
+    "usdcAge": 72,
+    "pick": 888,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 65,
+   "channel": 1,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795892959000000",
+   "tPred": "1795892959000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 19,
+    "priceMul": 914,
+    "usdcAge": 62,
+    "pick": 447,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 19,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5637003600000",
+   "nU": "100000000",
+   "tExec": "1795894159000000",
+   "tPred": "1795894159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 87,
+    "priceMul": 1025,
+    "usdcAge": 107,
+    "pick": 418,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 87,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6321585000000",
+   "nU": "100000000",
+   "tExec": "1795895359000000",
+   "tPred": "1795895359000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 106,
+    "priceMul": 1049,
+    "usdcAge": 82,
+    "pick": 478,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 106,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6469602600000",
+   "nU": "100000000",
+   "tExec": "1795896559000000",
+   "tPred": "1795896559000000"
+  },
+  {
+   "a": {
+    "fault": "as-stx",
+    "age": 46,
+    "priceMul": 1048,
+    "usdcAge": 47,
+    "pick": 487,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 46,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795897759000000",
+   "tPred": "1795897759000000"
+  },
+  {
+   "a": {
+    "fault": "list2",
+    "age": 2,
+    "priceMul": 1063,
+    "usdcAge": 45,
+    "pick": 580,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 2,
+   "channel": 3,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795898959000000",
+   "tPred": "1795898959000000"
+  },
+  {
+   "a": {
+    "fault": "expo-range",
+    "age": 68,
+    "priceMul": 940,
+    "usdcAge": 38,
+    "pick": 904,
+    "advance": 2
+   },
+   "expo": 12,
+   "age": 68,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795900159000000",
+   "tPred": "1795900159000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 2,
+    "priceMul": 904,
+    "usdcAge": 40,
+    "pick": 420,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 2,
+   "channel": 3,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795900759000000",
+   "tPred": "1795900759000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 70,
+    "priceMul": 1022,
+    "usdcAge": 84,
+    "pick": 642,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 70,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795901359000000",
+   "tPred": "1795901359000000"
+  },
+  {
+   "a": {
+    "fault": "conf",
+    "age": 3,
+    "priceMul": 955,
+    "usdcAge": 69,
+    "pick": 385,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 3,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795902559000000",
+   "tPred": "1795902559000000"
+  },
+  {
+   "a": {
+    "fault": "list2",
+    "age": 85,
+    "priceMul": 1020,
+    "usdcAge": 98,
+    "pick": 495,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 85,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795904359000000",
+   "tPred": "1795904359000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 32,
+    "priceMul": 938,
+    "usdcAge": 63,
+    "pick": 280,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 32,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5785021200000",
+   "nU": "100000000",
+   "tExec": "1795904959000000",
+   "tPred": "1795904959000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 103,
+    "priceMul": 1082,
+    "usdcAge": 89,
+    "pick": 168,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 103,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795905559000000",
+   "tPred": "1795905559000000"
+  },
+  {
+   "a": {
+    "fault": "above-env",
+    "age": 67,
+    "priceMul": 1032,
+    "usdcAge": 98,
+    "pick": 952,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 67,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795906759000000",
+   "tPred": "1795906759000000"
+  },
+  {
+   "a": {
+    "fault": "future-edge",
+    "age": 44,
+    "priceMul": 1011,
+    "usdcAge": 63,
+    "pick": 29,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": -60,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6235241400000",
+   "nU": "100000000",
+   "tExec": "1795907959000000",
+   "tPred": "1795907959000000"
+  },
+  {
+   "a": {
+    "fault": "stale",
+    "age": 68,
+    "priceMul": 999,
+    "usdcAge": 59,
+    "pick": 570,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 291,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795909759000000",
+   "tPred": "1795909759000000"
+  },
+  {
+   "a": {
+    "fault": "same-ts-diff-price",
+    "age": 58,
+    "priceMul": 1033,
+    "usdcAge": 106,
+    "pick": 661,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 58,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6689470410000",
+   "nU": "100000000",
+   "tExec": "1795910969000000",
+   "tPred": "1795910969000000"
+  },
+  {
+   "a": {
+    "fault": "pubs",
+    "age": 50,
+    "priceMul": 902,
+    "usdcAge": 7,
+    "pick": 92,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 50,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795912759000000",
+   "tPred": "1795912759000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 7,
+    "priceMul": 1031,
+    "usdcAge": 27,
+    "pick": 440,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 7,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795914559000000",
+   "tPred": "1795914559000000"
+  },
+  {
+   "a": {
+    "fault": "pubs",
+    "age": 106,
+    "priceMul": 1065,
+    "usdcAge": 22,
+    "pick": 322,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 106,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795915759000000",
+   "tPred": "1795915759000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 80,
+    "priceMul": 1062,
+    "usdcAge": 75,
+    "pick": 741,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 80,
+   "channel": 2,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795916959000000",
+   "tPred": "1795916959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 20,
+    "priceMul": 941,
+    "usdcAge": 45,
+    "pick": 106,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 20,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5803523400000",
+   "nU": "100000000",
+   "tExec": "1795918159000000",
+   "tPred": "1795918159000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 25,
+    "priceMul": 989,
+    "usdcAge": 24,
+    "pick": 516,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 25,
+   "channel": 1,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795919959000000",
+   "tPred": "1795919959000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 79,
+    "priceMul": 1022,
+    "usdcAge": 102,
+    "pick": 400,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 79,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6303082800000",
+   "nU": "100000000",
+   "tExec": "1795921759000000",
+   "tPred": "1795921759000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 26,
+    "priceMul": 1046,
+    "usdcAge": 65,
+    "pick": 985,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 26,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6451100400000",
+   "nU": "100000000",
+   "tExec": "1795923559000000",
+   "tPred": "1795923559000000"
+  },
+  {
+   "a": {
+    "fault": "replay-older",
+    "age": 48,
+    "priceMul": 1100,
+    "usdcAge": 19,
+    "pick": 289,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 48,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795924169000000",
+   "tPred": "1795924169000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 25,
+    "priceMul": 1072,
+    "usdcAge": 42,
+    "pick": 465,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 25,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795924759000000",
+   "tPred": "1795924759000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 27,
+    "priceMul": 994,
+    "usdcAge": 110,
+    "pick": 626,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 27,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795926559000000",
+   "tPred": "1795926559000000"
+  },
+  {
+   "a": {
+    "fault": "stale",
+    "age": 33,
+    "priceMul": 1068,
+    "usdcAge": 93,
+    "pick": 688,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 209,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795927159000000",
+   "tPred": "1795927159000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 39,
+    "priceMul": 975,
+    "usdcAge": 94,
+    "pick": 579,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 39,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6013215000000",
+   "nU": "100000000",
+   "tExec": "1795928959000000",
+   "tPred": "1795928959000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 93,
+    "priceMul": 970,
+    "usdcAge": 29,
+    "pick": 458,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 93,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795930159000000",
+   "tPred": "1795930159000000"
+  },
+  {
+   "a": {
+    "fault": "conf",
+    "age": 20,
+    "priceMul": 959,
+    "usdcAge": 104,
+    "pick": 956,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 20,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795931959000000",
+   "tPred": "1795931959000000"
+  },
+  {
+   "a": {
+    "fault": "replay-older",
+    "age": 41,
+    "priceMul": 1013,
+    "usdcAge": 47,
+    "pick": 514,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 41,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795933769000000",
+   "tPred": "1795933769000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 99,
+    "priceMul": 1009,
+    "usdcAge": 8,
+    "pick": 303,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 99,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795934359000000",
+   "tPred": "1795934359000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 57,
+    "priceMul": 1021,
+    "usdcAge": 20,
+    "pick": 97,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 57,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6296915400000",
+   "nU": "100000000",
+   "tExec": "1795934959000000",
+   "tPred": "1795934959000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 28,
+    "priceMul": 965,
+    "usdcAge": 21,
+    "pick": 982,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 28,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5951541000000",
+   "nU": "100000000",
+   "tExec": "1795935559000000",
+   "tPred": "1795935559000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 17,
+    "priceMul": 968,
+    "usdcAge": 88,
+    "pick": 292,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 17,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5970043200000",
+   "nU": "100000000",
+   "tExec": "1795936159000000",
+   "tPred": "1795936159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 25,
+    "priceMul": 924,
+    "usdcAge": 0,
+    "pick": 139,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 25,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5698677600000",
+   "nU": "100000000",
+   "tExec": "1795937359000000",
+   "tPred": "1795937359000000"
+  },
+  {
+   "a": {
+    "fault": "list0",
+    "age": 71,
+    "priceMul": 950,
+    "usdcAge": 107,
+    "pick": 634,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 71,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795938559000000",
+   "tPred": "1795938559000000"
+  },
+  {
+   "a": {
+    "fault": "above-env",
+    "age": 23,
+    "priceMul": 971,
+    "usdcAge": 35,
+    "pick": 900,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 23,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795939759000000",
+   "tPred": "1795939759000000"
+  },
+  {
+   "a": {
+    "fault": "stale-edge",
+    "age": 82,
+    "priceMul": 1013,
+    "usdcAge": 0,
+    "pick": 639,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 120,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6247576200000",
+   "nU": "100000000",
+   "tExec": "1795940959000000",
+   "tPred": "1795940959000000"
+  },
+  {
+   "a": {
+    "fault": "list2",
+    "age": 85,
+    "priceMul": 920,
+    "usdcAge": 107,
+    "pick": 199,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 85,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795942759000000",
+   "tPred": "1795942759000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 51,
+    "priceMul": 1064,
+    "usdcAge": 76,
+    "pick": 494,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 51,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6562113600000",
+   "nU": "100000000",
+   "tExec": "1795944559000000",
+   "tPred": "1795944559000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 32,
+    "priceMul": 1061,
+    "usdcAge": 19,
+    "pick": 532,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 32,
+   "channel": 3,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795945759000000",
+   "tPred": "1795945759000000"
+  },
+  {
+   "a": {
+    "fault": "expo-alt",
+    "age": 80,
+    "priceMul": 976,
+    "usdcAge": 45,
+    "pick": 616,
+    "advance": 1
+   },
+   "expo": -10,
+   "age": 80,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6019382400000",
+   "nU": "100000000",
+   "tExec": "1795946359000000",
+   "tPred": "1795946359000000"
+  },
+  {
+   "a": {
+    "fault": "extra-unknown",
+    "age": 36,
+    "priceMul": 1001,
+    "usdcAge": 39,
+    "pick": 568,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 36,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6173567400000",
+   "nU": "100000000",
+   "tExec": "1795947559000000",
+   "tPred": "1795947559000000"
+  },
+  {
+   "a": {
+    "fault": "neg",
+    "age": 110,
+    "priceMul": 973,
+    "usdcAge": 87,
+    "pick": 530,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 110,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795948159000000",
+   "tPred": "1795948159000000"
+  },
+  {
+   "a": {
+    "fault": "as-stx",
+    "age": 42,
+    "priceMul": 982,
+    "usdcAge": 89,
+    "pick": 285,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 42,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795949959000000",
+   "tPred": "1795949959000000"
+  },
+  {
+   "a": {
+    "fault": "pubs",
+    "age": 19,
+    "priceMul": 965,
+    "usdcAge": 73,
+    "pick": 587,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 19,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795951759000000",
+   "tPred": "1795951759000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 17,
+    "priceMul": 998,
+    "usdcAge": 28,
+    "pick": 278,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 17,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6155065200000",
+   "nU": "100000000",
+   "tExec": "1795952959000000",
+   "tPred": "1795952959000000"
+  },
+  {
+   "a": {
+    "fault": "same-ts-diff-price",
+    "age": 72,
+    "priceMul": 1024,
+    "usdcAge": 29,
+    "pick": 652,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 72,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6631188480000",
+   "nU": "100000000",
+   "tExec": "1795954169000000",
+   "tPred": "1795954169000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 7,
+    "priceMul": 1081,
+    "usdcAge": 67,
+    "pick": 447,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 7,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795955359000000",
+   "tPred": "1795955359000000"
+  },
+  {
+   "a": {
+    "fault": "list2",
+    "age": 10,
+    "priceMul": 995,
+    "usdcAge": 101,
+    "pick": 457,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 10,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795956559000000",
+   "tPred": "1795956559000000"
+  },
+  {
+   "a": {
+    "fault": "conf",
+    "age": 91,
+    "priceMul": 980,
+    "usdcAge": 58,
+    "pick": 932,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 91,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795958359000000",
+   "tPred": "1795958359000000"
+  },
+  {
+   "a": {
+    "fault": "same-ts-diff-price",
+    "age": 104,
+    "priceMul": 983,
+    "usdcAge": 31,
+    "pick": 878,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 104,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6365681910000",
+   "nU": "100000000",
+   "tExec": "1795958969000000",
+   "tPred": "1795958969000000"
+  },
+  {
+   "a": {
+    "fault": "bad-sig",
+    "age": 49,
+    "priceMul": 993,
+    "usdcAge": 26,
+    "pick": 21,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 49,
+   "channel": 4,
+   "code": "400022",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795960759000000",
+   "tPred": "1795960759000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 40,
+    "priceMul": 914,
+    "usdcAge": 44,
+    "pick": 614,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 40,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5637003600000",
+   "nU": "100000000",
+   "tExec": "1795962559000000",
+   "tPred": "1795962559000000"
+  },
+  {
+   "a": {
+    "fault": "replay-older",
+    "age": 37,
+    "priceMul": 1046,
+    "usdcAge": 98,
+    "pick": 596,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 37,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795964369000000",
+   "tPred": "1795964369000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 100,
+    "priceMul": 1002,
+    "usdcAge": 101,
+    "pick": 411,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 100,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795965559000000",
+   "tPred": "1795965559000000"
+  },
+  {
+   "a": {
+    "fault": "expo-range",
+    "age": 53,
+    "priceMul": 1071,
+    "usdcAge": 101,
+    "pick": 376,
+    "advance": 3
+   },
+   "expo": 12,
+   "age": 53,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795967359000000",
+   "tPred": "1795967359000000"
+  },
+  {
+   "a": {
+    "fault": "stale-edge",
+    "age": 57,
+    "priceMul": 988,
+    "usdcAge": 100,
+    "pick": 671,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 120,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6093391200000",
+   "nU": "100000000",
+   "tExec": "1795968559000000",
+   "tPred": "1795968559000000"
+  },
+  {
+   "a": {
+    "fault": "future-edge",
+    "age": 90,
+    "priceMul": 990,
+    "usdcAge": 76,
+    "pick": 701,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": -60,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6105726000000",
+   "nU": "100000000",
+   "tExec": "1795970359000000",
+   "tPred": "1795970359000000"
+  },
+  {
+   "a": {
+    "fault": "expo-alt",
+    "age": 68,
+    "priceMul": 1020,
+    "usdcAge": 51,
+    "pick": 545,
+    "advance": 1
+   },
+   "expo": -6,
+   "age": 68,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6290748000000",
+   "nU": "100000000",
+   "tExec": "1795970959000000",
+   "tPred": "1795970959000000"
+  },
+  {
+   "a": {
+    "fault": "stale",
+    "age": 38,
+    "priceMul": 939,
+    "usdcAge": 4,
+    "pick": 820,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 141,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795971559000000",
+   "tPred": "1795971559000000"
+  },
+  {
+   "a": {
+    "fault": "as-stx",
+    "age": 56,
+    "priceMul": 1003,
+    "usdcAge": 17,
+    "pick": 201,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 56,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795972759000000",
+   "tPred": "1795972759000000"
+  },
+  {
+   "a": {
+    "fault": "future-edge",
+    "age": 74,
+    "priceMul": 1065,
+    "usdcAge": 68,
+    "pick": 614,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": -60,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6568281000000",
+   "nU": "100000000",
+   "tExec": "1795973959000000",
+   "tPred": "1795973959000000"
+  },
+  {
+   "a": {
+    "fault": "btc-missing",
+    "age": 55,
+    "priceMul": 935,
+    "usdcAge": 108,
+    "pick": 996,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 55,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795975159000000",
+   "tPred": "1795975159000000"
+  },
+  {
+   "a": {
+    "fault": "stale",
+    "age": 15,
+    "priceMul": 917,
+    "usdcAge": 59,
+    "pick": 165,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 286,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795976959000000",
+   "tPred": "1795976959000000"
+  },
+  {
+   "a": {
+    "fault": "as-stx",
+    "age": 24,
+    "priceMul": 913,
+    "usdcAge": 67,
+    "pick": 9,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 24,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795977559000000",
+   "tPred": "1795977559000000"
+  },
+  {
+   "a": {
+    "fault": "extra-unknown",
+    "age": 34,
+    "priceMul": 932,
+    "usdcAge": 95,
+    "pick": 496,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 34,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5748016800000",
+   "nU": "100000000",
+   "tExec": "1795979359000000",
+   "tPred": "1795979359000000"
+  },
+  {
+   "a": {
+    "fault": "extra-unknown",
+    "age": 31,
+    "priceMul": 1063,
+    "usdcAge": 78,
+    "pick": 659,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 31,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6555946200000",
+   "nU": "100000000",
+   "tExec": "1795979959000000",
+   "tPred": "1795979959000000"
+  },
+  {
+   "a": {
+    "fault": "conf",
+    "age": 21,
+    "priceMul": 1046,
+    "usdcAge": 2,
+    "pick": 45,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 21,
+   "channel": 4,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795980559000000",
+   "tPred": "1795980559000000"
+  },
+  {
+   "a": {
+    "fault": "dup",
+    "age": 78,
+    "priceMul": 1051,
+    "usdcAge": 101,
+    "pick": 706,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 78,
+   "channel": 3,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795981159000000",
+   "tPred": "1795981159000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 104,
+    "priceMul": 992,
+    "usdcAge": 88,
+    "pick": 153,
+    "advance": 2
+   },
+   "expo": -8,
+   "age": 104,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6118060800000",
+   "nU": "100000000",
+   "tExec": "1795982359000000",
+   "tPred": "1795982359000000"
+  },
+  {
+   "a": {
+    "fault": "channel",
+    "age": 83,
+    "priceMul": 993,
+    "usdcAge": 15,
+    "pick": 911,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 83,
+   "channel": 0,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "null",
+   "tExec": "1795984159000000",
+   "tPred": "1795984159000000"
+  },
+  {
+   "a": {
+    "fault": "expo-alt",
+    "age": 82,
+    "priceMul": 1088,
+    "usdcAge": 88,
+    "pick": 95,
+    "advance": 2
+   },
+   "expo": -6,
+   "age": 82,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "6710131200000",
+   "nU": "100000000",
+   "tExec": "1795985359000000",
+   "tPred": "1795985359000000"
+  },
+  {
+   "a": {
+    "fault": "extra-unknown",
+    "age": 89,
+    "priceMul": 931,
+    "usdcAge": 100,
+    "pick": 968,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 89,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5741849400000",
+   "nU": "100000000",
+   "tExec": "1795985959000000",
+   "tPred": "1795985959000000"
+  },
+  {
+   "a": {
+    "fault": "expo-range",
+    "age": 98,
+    "priceMul": 1017,
+    "usdcAge": 53,
+    "pick": 309,
+    "advance": 1
+   },
+   "expo": 11,
+   "age": 98,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795986559000000",
+   "tPred": "1795986559000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 106,
+    "priceMul": 962,
+    "usdcAge": 97,
+    "pick": 461,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 106,
+   "channel": 4,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5933038800000",
+   "nU": "100000000",
+   "tExec": "1795988359000000",
+   "tPred": "1795988359000000"
+  },
+  {
+   "a": {
+    "fault": "as-stx",
+    "age": 81,
+    "priceMul": 1023,
+    "usdcAge": 73,
+    "pick": 166,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 81,
+   "channel": 3,
+   "code": "400015",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795988959000000",
+   "tPred": "1795988959000000"
+  },
+  {
+   "a": {
+    "fault": "conf-edge",
+    "age": 30,
+    "priceMul": 933,
+    "usdcAge": 91,
+    "pick": 748,
+    "advance": 1
+   },
+   "expo": -8,
+   "age": 30,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5754184200000",
+   "nU": "100000000",
+   "tExec": "1795989559000000",
+   "tPred": "1795989559000000"
+  },
+  {
+   "a": {
+    "fault": "none",
+    "age": 60,
+    "priceMul": 967,
+    "usdcAge": 11,
+    "pick": 170,
+    "advance": 3
+   },
+   "expo": -8,
+   "age": 60,
+   "channel": 3,
+   "code": "ok",
+   "specValid": true,
+   "nB": "5963875800000",
+   "nU": "100000000",
+   "tExec": "1795991359000000",
+   "tPred": "1795991359000000"
+  },
+  {
+   "a": {
+    "fault": "expo-range",
+    "age": 19,
+    "priceMul": 1049,
+    "usdcAge": 15,
+    "pick": 211,
+    "advance": 3
+   },
+   "expo": 12,
+   "age": 19,
+   "channel": 4,
+   "code": "400012",
+   "specValid": false,
+   "nB": "null",
+   "nU": "100000000",
+   "tExec": "1795993159000000",
+   "tPred": "1795993159000000"
+  }
+ ],
+ "violations": [],
+ "outcomes": {
+  "400012": 43,
+  "400015": 50,
+  "400022": 18,
+  "ok": 89
+ },
+ "sameTsAccepted": 8
+}

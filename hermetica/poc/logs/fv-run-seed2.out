@@ -1,0 +1,27 @@
+
+ RUN  v4.0.18 <repo>/poc
+
+The Vitest environment clarinet defines the "transformMode". This options was deprecated in Vitest 4 and will be removed in the next major version. Please, use "viteEnvironment" instead.
+step 25 time 279ms live=0
+step 50 request 198ms live=2
+step 75 log(zero,+) 303ms live=2
+step 100 request 881ms live=2
+step 125 deposit 509ms live=5
+step 150 deposit 586ms live=8
+step 175 redeem 664ms live=7
+step 200 log(max,+) 611ms live=5
+step 225 log(zero,-) 471ms live=6
+step 250 fund(public) 327ms live=8
+step 275 redeem 1086ms live=7
+step 300 fundMany 341ms live=7
+step 325 fund(manager) 236ms live=6
+step 350 redeem 1217ms live=5
+ ✓ tests/fv-shareprice.test.ts (1 test) 307809ms
+     ✓ random action sequences preserve SPEC invariants  307806ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  13:26:38
+   Duration  308.90s (transform 63ms, setup 45ms, import 87ms, tests 307.81s, environment 755ms)
+
+EXIT 0
