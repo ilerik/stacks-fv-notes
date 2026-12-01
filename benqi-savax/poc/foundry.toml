@@ -1,0 +1,6 @@
+[profile.default]
+src = "test"
+test = "test"
+libs = ["lib"]
+evm_version = "cancun"
+# After checkout: forge install foundry-rs/forge-std --no-git

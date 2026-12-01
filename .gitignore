@@ -2,3 +2,15 @@ node_modules/
 .cache/
 .market-src/
 .env
+
+# Foundry / TLC local artifacts (do not vendor tla2tools.jar or forge-std)
+cache/
+out/
+lib/
+tla2tools.jar
+states/
+*.bin
+MC_TTrace_*
+__pycache__/
+*.pyc
+MC_TTrace_*.tla
